@@ -1,3 +1,3 @@
 The following features are provided by Parrot:
 
-# Solr 4 server
+* Solr 4 server
