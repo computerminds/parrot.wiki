@@ -1,1 +1,3 @@
-Welcome to the parrot wiki!
+Documentation of Parrot is key, please feel free to add or edit where needed!
+
+* [[Features]]
