@@ -17,7 +17,7 @@ The default Solr config supplied with Parrot is the standard attempt to be compa
 Custom Solr config
 ------------------
 
-If you need to use a custom solr config, then you can edit the files here:
+If you need to use a custom solr config, then you can edit the files here on the host machine:
 
     solr-config/drupal-solr-common/
 
