@@ -24,3 +24,19 @@ If you need to use a custom solr config, then you can edit the files here on the
 After making your changes, simply reload the VM to make the updates to the Solr server:
 
     vagrant reload
+
+
+Extra Solr cores
+----------------
+
+If you need completely different Solr configurations, then you can make use of totally separate Solr cores.
+
+Parrot makes this easy, all you need to do is copy the `solr-config/drupal-solr-common` directory on the host machine to a directory like: `solr-config/new-solr-core-name`, change the config you need to and then re-run to the provisioner the VM:
+
+    vagrant provision
+
+And the new core will be provisioned and added to the Solr configuration.
+
+You can then use this new core in Drupal with details like this:
+
+    http://localhost:8983/solr/new-solr-core-name
