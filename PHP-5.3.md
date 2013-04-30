@@ -22,3 +22,18 @@ To make puppet apply them to your PHP installation in Parrot.
 
 You may need to customise things like memory limits temporarily or error reporting settings etc.
 Think about the changes you are making though, and if they are appropriate to be shared in the base config and pushed back upstream.
+
+
+Extensions
+----------
+
+We install the following PHP extensions and configure them:
+
+* [[PHP-Suhosin]]
+* [[APC]]
+* [[PHP-CURL]]
+* [[PHP-MySQL]]
+* [[PHP-GD]]
+* [[PHP-sqlite]]
+* [[PHP-XMLRPC]]
+* [[PHP-XDEBUG]]
