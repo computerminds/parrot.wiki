@@ -3,6 +3,9 @@ The following features are provided by Parrot:
 * [[Solr 4 server]]
 * [[MySQL server]]
 * [[PHP 5.3]]
+* [[Varnish 3]]
+* [[Apache 2]]
+* [[PHPMyAdmin]]
 * [[SSH agent forwarding]]
 
 
