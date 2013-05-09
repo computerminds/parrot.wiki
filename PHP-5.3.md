@@ -37,3 +37,4 @@ We install the following PHP extensions and configure them:
 * [[PHP-sqlite]]
 * [[PHP-XMLRPC]]
 * [[PHP-XDEBUG]]
+* [[xhprof]]
