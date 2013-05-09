@@ -9,6 +9,7 @@ The following features are provided by Parrot:
 * [[PHPMyAdmin]]
 * [[xhprof]]
 * [[SSH agent forwarding]]
+* [[Oh My Zsh]]
 
 
 Feature suggestions
