@@ -1,4 +1,4 @@
-Parrot's HTTP stack is relatively simple, we have a Varnish HTTP Accelerator listening on port 80, and forwarding requests to Apache on port 8080.
+Parrot's HTTP stack is relatively simple, we have a [[Varnish HTTP Accelerator|Varnish 3]] listening on port 80, and forwarding requests to [[Apache|Apache 2]] on port 8080.
 
 
 Forwarded ports
