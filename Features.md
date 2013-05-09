@@ -7,6 +7,7 @@ The following features are provided by Parrot:
   * [[Varnish 3]]
   * [[Apache 2]]
 * [[PHPMyAdmin]]
+* [[xhprof]]
 * [[SSH agent forwarding]]
 
 
