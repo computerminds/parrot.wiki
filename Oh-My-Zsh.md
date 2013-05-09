@@ -1,0 +1,1 @@
+We install Oh My Zsh (https://github.com/robbyrussell/oh-my-zsh) for the root user on the guest VM, because you know, it's useful!
