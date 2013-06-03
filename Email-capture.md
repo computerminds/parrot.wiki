@@ -6,7 +6,7 @@ Essentially if your PHP application sends an email, it'll get redirected and cap
 Accessing
 ---------
 
-You can use any IMAP email client to access the redirected emails with the following details *from the host*:
+You can use any *IMAP* email client to access the redirected emails with the following details *from the host*:
 
 * server: localhost
 * port: 1143
