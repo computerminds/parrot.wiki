@@ -1,0 +1,24 @@
+Parrot captures all emails sent to any email address via postfix and redirects them to the vagrant user's mailbox for easy reading.
+
+Essentially if your PHP application sends an email, it'll get redirected and captured for you to read.
+
+
+Accessing
+---------
+
+You can use any IMAP email client to access the redirected emails with the following details *from the host*:
+
+* server: localhost
+* port: 1143
+* user: vagrant
+* password: vagrant
+* authentication type: plaintext
+
+
+Tested clients
+--------------
+
+The setup has been tested with the following clients:
+
+* OSX Mail
+* Mozilla Thunderbird
