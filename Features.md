@@ -10,6 +10,7 @@ The following features are provided by Parrot:
 * [[xhprof]]
 * [[SSH agent forwarding]]
 * [[Oh My Zsh]]
+* [[Email capture]]
 
 
 Feature suggestions
