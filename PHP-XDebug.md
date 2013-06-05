@@ -19,4 +19,11 @@ Our XDebug base configuration looks like this:
     ; Set the remote address to the default address of our host machine, magic.
     xdebug.remote_host=10.0.2.2
     xdebug.remote_port=9000
+    ; Output links compatible with the PHPStorm Remote Call plugin running on the host. 
+    xdebug.file_link_format="javascript:var rq = new XMLHttpRequest(); rq.open(\"GET\", \"http://localhost:8091?message=%f:%l\", true); rq.send(null);"
 
+
+PHPStorm Remote Call plugin
+---------------------------
+
+If you use the PHPStorm IDE for development then install the 'Remote Call' plugin from the Plugins manager inside PHPStorm (Preferences > Plugins). Now the rows in XDebug stack traces (which are displayed in the browser when there's a fatal error) will be clickable links which jump you straight to the file/line in PHPStorm!
