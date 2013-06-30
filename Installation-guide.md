@@ -3,6 +3,7 @@ Requirements
 
 * [Vagrant](http://www.vagrantup.com/) and [Virtualbox](https://www.virtualbox.org/)
 * Linux or OSX based host system (We require NFS, so don't support Windows)
+* [Vagrant cachier plugin](https://github.com/fgrehm/vagrant-cachier#installation)
 * [Lots of free RAM](http://lmgtfy.com/?q=computer+memory+upgrade)
 
 
