@@ -1,11 +1,11 @@
 The following features are provided by Parrot:
 
-* [[Solr 4 server]]
 * [[MySQL server]]
 * [[PHP 5.3]]
 * [[HTTP Stack]]
   * [[Varnish 3]]
   * [[Apache 2]]
+* [[Solr 4 server]]
 * [[PHPMyAdmin]]
 * [[xhprof]]
 * [[SSH agent forwarding]]
