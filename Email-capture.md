@@ -22,3 +22,4 @@ The setup has been tested with the following clients:
 
 * OSX Mail
 * Mozilla Thunderbird
+* Postbox 3
