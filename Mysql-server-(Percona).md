@@ -1,4 +1,4 @@
-Parrot comes with a MySQL server instance, that will tune itself to the size of VM it's provisioned on. A default MySQL user is set up for accessing databases from both guest and host OS.
+Parrot comes with a Percona server instance (MySQL), that will tune itself to the size of VM it's provisioned on. A default MySQL user is set up for accessing databases from both guest and host OS.
 
 Accessing
 ---------
