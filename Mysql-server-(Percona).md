@@ -14,6 +14,22 @@ So you can use the following command line to connect:
 From either the guest or host.
 
 
+Drupal configuration
+--------------------
+
+To use these settings with Drupal you need something like the following in your settings.php:
+
+     $databases['default']['default'] = array(
+       'driver' => 'mysql',
+       'database' => '{database}',
+       'username' => 'root',
+       'password' => 'root',
+       'host' => '127.0.0.1',
+     );
+
+
+
+
 Auto database import
 --------------------
 
