@@ -23,3 +23,5 @@ The setup has been tested with the following clients:
 * OSX Mail
 * Mozilla Thunderbird
 * Postbox 3
+
+Please ensure you already have those clients set up for use before using with Parrot's email capture.
