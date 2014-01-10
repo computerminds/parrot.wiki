@@ -1,4 +1,4 @@
-Parrot comes with a Percona server instance (MySQL), that will tune itself to the size of VM it's provisioned on. A default MySQL user is set up for accessing databases from both guest and host OS.
+Parrot comes with a MySQL server instance, that will tune itself to the size of VM it's provisioned on. A default MySQL user is set up for accessing databases from both guest and host OS.
 
 Accessing
 ---------
@@ -36,6 +36,15 @@ Auto database import
 To make it really easy to import databases into Parrot, you can simply pop a `database_name.sql` file into the `databases` directory on the host an run `vagrant provision` and Parrot will ensure that there is a database in MySQL called `database_name` and will import the file into that database.
 
 This means that you can easily do a `vagrant destroy;vagrant up` and effectively reset the VM and databases back to a good working state very quickly.
+
+Database export
+--------------------
+
+If you want to rebuild your VM you may find that you restore old (or empty!) databases instead of the databases with the latest data in them.
+
+If you want to quickly dump all the databases in the VM out into the auto import database folder then you can run the following script and Parrot will `mysqldump` them all out.
+
+    scripts/dump-databases.sh
 
 
 Default MySQL config
