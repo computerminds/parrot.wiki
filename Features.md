@@ -1,6 +1,6 @@
 The following features are provided by Parrot:
 
-* [[MySQL server (percona)]]
+* [[MySQL server]]
 * [[PHP 5.3]]
 * [[HTTP Stack]]
   * [[Varnish 3]]
