@@ -4,6 +4,7 @@ There are a number of high-level topics:
 
 * [[Installation guide]]
 * [[Installing your first Drupal site]]
+* [[Configuration]]
 * [[Features]]
 * [[Design philosophy]]
 * [[Using Drush with Parrot]]
