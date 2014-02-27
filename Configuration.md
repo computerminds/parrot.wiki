@@ -7,7 +7,7 @@ To configure Parrot, place a file called: `config.yml` into the root of the parr
     memory: 2048
     with_gui: false
     ip: "192.168.50.4"
-    php: "5.3"
+    php_version: "5.3"
 
 The syntax is yaml, in case you hadn't guessed.
 
