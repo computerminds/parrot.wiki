@@ -1,4 +1,6 @@
-PHP 5.3 is installed from the official Ubuntu repos.
+PHP 5.3 (the default) is installed from the official Ubuntu repos.
+
+You can easily [configure Parrot to install PHP 5.4 or PHP 5.5](Configuration) from alternative repos.
 
 
 Base configuration
