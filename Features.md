@@ -1,7 +1,7 @@
 The following features are provided by Parrot:
 
 * [[MySQL server]]
-* [[PHP 5.3]]
+* [[PHP]]
 * [[HTTP Stack]]
   * [[Varnish 3]]
   * [[Apache 2]]
