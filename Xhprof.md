@@ -11,7 +11,7 @@ If you use the Devel module you can enable xhprof logging very easily by using t
 
 For the xhprof path:
 
-    /usr/share/php5-xhprof/
+    /usr/share/php/
 
 For the xhprof URL:
 
