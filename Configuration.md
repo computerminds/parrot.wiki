@@ -26,4 +26,4 @@ The options that you can configure are:
 * `webroot_subdir` - A subdirectory within each sites directory to append to create the Apache vhost doc root. If you use this, you want a leading slash, but not a trailing one.
 * `box_name` - The identifier of the VM. Useful if you want multiple instances of Parrot to run simultaneously.
 
-Note: to configure forwarded ports, edit the 'Vagrantfile' file at the root of your parrot installation. This should be done very carefully!
+Note: to configure forwarded ports, edit the 'Vagrantfile' file at the root of your parrot installation, and take note of the existing forwarded ports. This should be done very carefully! Guest ports with numbers greater than 1024 can be forwarded to the same number on the host, but those lower than 1024 need forwarding to a new number, greater than 1024. Port numbers should be kept unique.
