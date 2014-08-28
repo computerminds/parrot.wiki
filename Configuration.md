@@ -11,6 +11,7 @@ To configure Parrot, place a file called: `config.yml` into the root of the parr
     mysql_version: "5.5"
     webroot_subdir: ""
     box_name: "Parrot"
+    varnish_enabled: false
 
 The syntax is yaml, in case you hadn't guessed.
 
@@ -25,5 +26,6 @@ The options that you can configure are:
 * `mysql_version` - The MySQL version to install, valid values are: '5.5' or '5.6'. Note that you will need to rebuild the VM if you change this option: `vagrant destroy;vagrant up` make sure you save any important data first!
 * `webroot_subdir` - A subdirectory within each sites directory to append to create the Apache vhost doc root. If you use this, you want a leading slash, but not a trailing one.
 * `box_name` - The identifier of the VM. Useful if you want multiple instances of Parrot to run simultaneously.
+* `varnish_enabled` - Normally Varnish is running, but traffic does not go through it, but if you want to use Varnish, then set this option to true.
 
 Note: to configure forwarded ports, edit the 'Vagrantfile' file at the root of your parrot installation, and take note of the existing forwarded ports. This should be done very carefully! Guest ports with numbers greater than 1024 can be forwarded to the same number on the host, but those lower than 1024 need forwarding to a new number, greater than 1024. Port numbers should be kept unique.
