@@ -16,7 +16,9 @@ Local configuration
 
 We know that you may wish to override the base configuration or change the PHP configuration in addition to the base config, so we provide a file to store those changes that will be applied for you, but is ignored by git for easy merging etc.
 
-The file you should put local modifications in is `parrot-config/php/parrot-local.ini`, and after making changes run:
+The file you should put local modifications in is `parrot-config/php/parrot-local.ini` there's a template in `parrot-config/php/parrot-local.ini.template` to copy if you need it.
+
+After making changes run:
 
     vagrant provision
 
