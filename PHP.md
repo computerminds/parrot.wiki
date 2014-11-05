@@ -33,7 +33,6 @@ Extensions
 
 We install the following PHP extensions and configure them:
 
-* [[PHP-Suhosin]]
 * [[APC]]
 * [[PHP-CURL]]
 * [[PHP-MySQL]]
