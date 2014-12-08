@@ -34,7 +34,7 @@ To use these settings with Drupal you need something like the following in your 
 Auto database import
 --------------------
 
-To make it really easy to import databases into Parrot, you can simply pop a `database_name.sql` file into the `databases` directory on the host an run `vagrant provision` and Parrot will ensure that there is a database in MySQL called `database_name` and will import the file into that database.
+To make it really easy to import databases into Parrot, you can simply pop a `database_name.sql` or `database_name.sql.gz` file into the `databases` directory on the host and run `vagrant provision` and Parrot will ensure that there is a database in MySQL called `database_name` and will import the file into that database, extracting the file on the fly using gzip if needed.
 
 This means that you can easily do a `vagrant destroy;vagrant up` and effectively reset the VM and databases back to a good working state very quickly.
 
