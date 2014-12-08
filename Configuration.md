@@ -12,6 +12,13 @@ To configure Parrot, place a file called: `config.yml` into the root of the parr
     webroot_subdir: ""
     box_name: "Parrot"
     varnish_enabled: false
+    cpus: 1
+    forward_solr: true
+    forward_mysql: true
+    forward_varnish: true
+    forward_apache: true
+    forward_https: true
+    forward_dovecot: true
 
 The syntax is yaml, in case you hadn't guessed.
 
@@ -27,5 +34,12 @@ The options that you can configure are:
 * `webroot_subdir` - A subdirectory within each sites directory to append to create the Apache vhost doc root. If you use this, you want a leading slash, but not a trailing one.
 * `box_name` - The identifier of the VM. Useful if you want multiple instances of Parrot to run simultaneously.
 * `varnish_enabled` - Normally Varnish is running, but traffic does not go through it, but if you want to use Varnish, then set this option to true.
+* `cpus` - The number of virtual CPUs to give to the Parrot virtual machine.
+* `forward_solr` - Determine if the Solr port should be forwarded from host to guest.
+* `forward_mysql` - Determine if the MySQL port should be forwarded from host to guest.
+* `forward_varnish` - Determine if the Varnish port should be forwarded from host to guest.
+* `forward_apache` - Determine if the Apache port should be forwarded from host to guest.
+* `forward_https` - Determine if the HTTPS port should be forwarded from host to guest.
+* `forward_dovecot` - Determine if the Dovecot port should be forwarded from host to guest.
 
 Note: to configure forwarded ports, edit the 'Vagrantfile' file at the root of your parrot installation, and take note of the existing forwarded ports. This should be done very carefully! Guest ports with numbers greater than 1024 can be forwarded to the same number on the host, but those lower than 1024 need forwarding to a new number, greater than 1024. Port numbers should be kept unique.
