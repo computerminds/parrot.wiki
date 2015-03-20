@@ -1,6 +1,6 @@
 Parrot installs the xhprof PHP extension and sets up the web-based user interface. You can access it by visiting:
 
-    http://localhost/xhprof
+    http://localhost:8181/xhprof
 
 From the host.
 
