@@ -9,4 +9,23 @@
 
 Here is an example of the steps for an Ubuntu host.
 
+```bash
+cd sites
+# current drupal 7.x version is 7.38
+drush dl drupal
+...
+mv drupal-7.38 test.localdomain.dev
+cd ../
+vagrant up
+...
+vagrant provision
+...
+# login to guest mysql server
+mysql -u root -proot -h 127.0.0.1 -P 3306
+# Create the database
+mysql> CREATE DATABASE `localdomain` CHARACTER SET utf8 COLLATE utf8_general_ci;
+mysql> exit
 
+# Edit /etc/hosts. Needs sudo if you are not root.
+sudo echo '192.168.50.4' >> /etc/hosts
+```
