@@ -27,5 +27,5 @@ mysql> CREATE DATABASE `localdomain` CHARACTER SET utf8 COLLATE utf8_general_ci;
 mysql> exit
 
 # Edit /etc/hosts. Needs sudo if you are not root.
-sudo echo '192.168.50.4' >> /etc/hosts
+sudo echo '192.168.50.4  test.localdomain.dev' >> /etc/hosts
 ```
