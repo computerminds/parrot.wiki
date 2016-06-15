@@ -7,8 +7,6 @@ To configure Parrot, place a file called: `config.yml` into the root of the parr
     memory: 2048
     with_gui: false
     ip: "192.168.50.4"
-    php_version: "5.3"
-    mysql_version: "5.5"
     webroot_subdir: ""
     box_name: "Parrot"
     varnish_enabled: false
@@ -29,8 +27,6 @@ The options that you can configure are:
 * `memory` - The amount of memory to provision the virtual machine with, in MB.
 * `with_gui` - Show the virtual machine provider's GUI when the virtual machine is booted.
 * `ip` - The IP address of the provisioned virtual machine. Note that this will need to be unique among running virtual machines on your host machine.
-* `php_version` - The PHP version to install, valid values are: '5.3', '5.4' or '5.5'. Note that you will need to rebuild the VM if you change this option: `vagrant destroy;vagrant up` make sure you save any important data first!
-* `mysql_version` - The MySQL version to install, valid values are: '5.5' or '5.6'. Note that you will need to rebuild the VM if you change this option: `vagrant destroy;vagrant up` make sure you save any important data first!
 * `webroot_subdir` - A subdirectory within each sites directory to append to create the Apache vhost doc root. If you use this, you want a leading slash, but not a trailing one.
 * `box_name` - The identifier of the VM. Useful if you want multiple instances of Parrot to run simultaneously.
 * `varnish_enabled` - Normally Varnish is running, but traffic does not go through it, but if you want to use Varnish, then set this option to true.
