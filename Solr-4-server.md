@@ -19,7 +19,7 @@ Custom Solr config
 
 If you need to use a custom solr config, then you can edit the files here on the host machine:
 
-    puppet-config/solr/00-drupal-solr-common/
+    parrot-config/solr/00-drupal-solr-common/
 
 After making your changes, simply reload the VM to make the updates to the Solr server:
 
