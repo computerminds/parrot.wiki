@@ -7,11 +7,11 @@ From the host.
 Settings for Drupal
 -------------------
 
-If you use the Devel module you can enable xhprof logging very easily by using the following for the settings on Devel's configuration page:
+If you use the Devel module you can enable xhprof logging by using the following for the settings on Devel's configuration page:
 
-For the xhprof path:
+For the xhprof path - though note that you currently need to manually set up a symlink inside parrot from `/usr/share/php-xhprof/xhprof_lib` to `/usr/share/php-xhprof`: 
 
-    /usr/share/php/
+    /usr/share/php-xhprof
 
 For the xhprof URL:
 
