@@ -28,3 +28,10 @@ You may need to reload the VM to make sure that everything is up correctly, run:
     vagrant reload
 
 To do so.
+
+Next steps
+----------
+
+* [[Keeping Parrot up to date]]
+* [[Installing your first Drupal site]]
+* [[Configuration]]
