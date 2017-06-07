@@ -3,6 +3,9 @@ Parrot installs the xhprof PHP extension and goes halfway to setting up the web-
 * `/usr/share/php-xhprof/xhprof_lib` pointing to `/usr/share/php-xhprof/lib`
 * `/usr/share/php/xhprof_html` pointing to `/usr/share/php-xhprof/html`
 
+* `ln -s /usr/share/php-xhprof/lib/ /usr/share/php-xhprof/xhprof_lib`
+* `ln -s /usr/share/php-xhprof/html/ /usr/share/php/xhprof_html`
+
 Then you need to edit the virtual host definition for Xhprof so that the PHP is executed, adding these lines inside the `<Directory>` element in `/etc/apache2/conf-enabled/xhprof.conf` (inside parrot):
 
 ```
