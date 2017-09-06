@@ -6,7 +6,7 @@ You can easily configure different sites to use the different PHP versions.
 Using PHP 7
 -----------
 
-PHP 5.6 is the default PHP interpreter for sites hosted by Parrot, but it's easy to change using PHP 7.0 if you want.
+PHP 5.6 is the default PHP interpreter for sites hosted by Parrot, but it's easy to change using PHP 7.1 if you want.
 
 Simply add a file called:
 
@@ -16,7 +16,7 @@ In the root folder of a site hosted with Parrot and run:
 
     vagrant provision
 
-Parrot will detect the file and change to sending PHP requests to the PHP 7.0 FPM instance.
+Parrot will detect the file and change to sending PHP requests to the PHP 7.1 FPM instance. Alternatively, you can name the file `.parrot-php7.1` or `.parrot-php7.0` (to use the PHP 7.0 FPM instance).
 
 
 Base configuration
