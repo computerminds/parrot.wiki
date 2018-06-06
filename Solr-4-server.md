@@ -31,7 +31,7 @@ Extra Solr cores
 
 If you need completely different Solr configurations, then you can make use of totally separate Solr cores.
 
-Parrot makes this easy, all you need to do is copy the `puppet-config/solr/00-drupal-solr-common` directory on the host machine to a directory like: `puppet-config/solr/new-solr-core-name`, change the config you need to and then re-run to the provisioner the VM:
+Parrot makes this easy, all you need to do is copy the `parrot-config/solr/00-drupal-solr-common` directory on the host machine to a directory like: `parrot-config/solr/new-solr-core-name`, change the config you need to and then re-run to the provisioner the VM:
 
     vagrant provision
 
